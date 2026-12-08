@@ -1,13 +1,13 @@
 [project]
-name = "p10-ssl"
+name = "projet-10"
 version = "0.1.0"
-description = "Add your description here"
+description = "Classification d'IRM cérébrales (cancer / normal) avec peu de labels : embeddings ResNet50, clustering et apprentissage semi-supervisé"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
     "ipykernel>=7.3.0",
     "ipython>=9.15.0",
-    "matplot>=0.1.9",
+    "matplotlib>=3.10",
     "nbconvert>=7.17.1",
     "pandas>=3.0.5",
     "pillow>=12.3.0",

@@ -17,6 +17,10 @@ Projet de formation : peut-on classer des IRM cérébrales (**cancer** / **norma
 
 ## Résultats
 
+![Clustering des embeddings projetés par PCA : K-Means vs clustering hiérarchique](output.png)
+
+*Projection PCA des embeddings : le clustering hiérarchique (en haut à droite) sépare bien mieux les deux classes que K-Means (en haut à gauche).*
+
 | Approche | Évaluation | AUC | Accuracy | Rappel « cancer » |
 |---|---|---|---|---|
 | Régression logistique (100 images labellisées) | validation croisée 5 folds | 0,96 ± 0,02 | – | – |
@@ -36,4 +40,8 @@ Python · PyTorch / torchvision · scikit-learn · pandas · matplotlib / seabor
 uv sync
 ```
 
-Placer les images dans `data/mri_dataset_brain_cancer_oc/` (sous-dossiers `avec_labels/cancer`, `avec_labels/normal` et `sans_label`), puis exécuter le notebook `prep_data.ipynb`.
+Placer les images dans `data/mri_dataset_brain_cancer_oc/` (sous-dossiers `avec_labels/cancer`, `avec_labels/normal` et `sans_label`), puis exécuter le notebook `brain_mri.ipynb`.
+
+## Licence
+
+Code sous licence [MIT](LICENSE). Le jeu de données n'est pas couvert par cette licence.
